@@ -21,7 +21,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: mahmoud-portfolio
+        working-directory: mahmoud-portfolio/mahmoud-portfolio-v2
 
     steps:
       - name: Checkout
@@ -44,7 +44,7 @@ jobs:
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: mahmoud-portfolio/dist
+           path: mahmoud-portfolio/mahmoud-portfolio-v2/dist
 
   deploy:
     needs: build
