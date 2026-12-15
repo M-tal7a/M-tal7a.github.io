@@ -19,10 +19,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: mahmoud-portfolio/mahmoud-portfolio-v2
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -44,7 +40,7 @@ jobs:
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-           path: mahmoud-portfolio/mahmoud-portfolio-v2/dist
+          path: dist
 
   deploy:
     needs: build
